@@ -70,7 +70,7 @@ COPY files/dnf/*.repo /etc/yum.repos.d/
 ARG FEDORA_RELEASE
 RUN curl -fSL --retry 3 --output /tmp/rpmfusion-free-release.rpm \
         "https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-${FEDORA_RELEASE}.noarch.rpm" && \
-    echo "8af2dbb02e3a72f0961ec79cf1ea3f350719cb830b0f99f59e939389feb34b1c  /tmp/rpmfusion-free-release.rpm" | sha256sum --check - && \
+    echo "0fcd3000f838678d9db51791cc8d92aca009b1b01d41a49b2f627535b5b1da08  /tmp/rpmfusion-free-release.rpm" | sha256sum --check - && \
     dnf install -y /tmp/rpmfusion-free-release.rpm && \
     rm /tmp/rpmfusion-free-release.rpm
 
